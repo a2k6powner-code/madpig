@@ -14,7 +14,7 @@ import org.tyrann.madpig.entity.MadPigEntity;
 public class MadPigRenderer extends MobRenderer<MadPigEntity, net.minecraft.client.model.PigModel<MadPigEntity>> {
     
     private static final ResourceLocation TEXTURE = 
-        ResourceLocation.parse("textures/entity/pig/pig.png");
+        ResourceLocation.fromNamespaceAndPath(Madpig.MOD_ID, "textures/entity/mad_pig.png");
 
     public MadPigRenderer(EntityRendererProvider.Context context) {
         super(context, new net.minecraft.client.model.PigModel<>(context.bakeLayer(net.minecraft.client.model.geom.ModelLayers.PIG)), 0.7F);
