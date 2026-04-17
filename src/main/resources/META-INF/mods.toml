@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="madpig"
+version="1.0-ALPHA"
+displayName="Mad Pig Mod"
+displayTest="MATCH_VERSION"
+authors="tyrann"
+description='''
+Adds a chance for pigs to go mad, becoming cannibalistic predators with wide eyes.
+'''
+
+[[dependencies.madpig]]
+modId="forge"
+mandatory=true
+versionRange="[47.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.madpig]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
